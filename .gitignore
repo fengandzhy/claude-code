@@ -1,0 +1,21 @@
+# 依赖
+node_modules/
+
+# 密钥和环境变量（千万不要提交）
+.env
+.env.*
+!.env.example
+
+# 日志
+npm-debug.log*
+*.log
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# 系统文件
+Thumbs.db
+Desktop.ini
+.DS_Store
